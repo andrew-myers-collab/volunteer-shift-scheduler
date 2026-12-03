@@ -1,5 +1,7 @@
 # volunteer-shift-scheduler
 
+[![ci](https://github.com/andrew-myers-collab/volunteer-shift-scheduler/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/volunteer-shift-scheduler/actions/workflows/ci.yml)
+
 ## Problem
 A volunteer coordinator fills shifts by hand, so the same few people get most shifts and some shifts stay empty with no explanation. This tool reads shifts, roles, and availability, assigns people by a fair rule, and prints a gaps report that says why each empty seat is empty. Python 3.12+, standard library only.
 
